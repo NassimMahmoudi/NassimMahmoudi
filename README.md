@@ -1,16 +1,16 @@
 <h1 align="center">Hey, I'm Nassim 👋</h1>
 
-<h3 align="center">CEO &amp; Founder of <a href="https://claysystems.de/">ClaySystems</a> · Full-Stack Engineer · AI &amp; Automation Builder</h3>
+<h3 align="center">CEO &amp; Founder of <a href="https://claysystems.de/">Clay Systems</a> · Full-Stack Engineer · AI &amp; Automation Builder</h3>
 
 <p align="center">
-  <a href="https://claysystems.de/"><img src="https://img.shields.io/badge/ClaySystems-Founder_%26_CEO-1E4AA8?style=for-the-badge&logoColor=white" alt="ClaySystems" /></a>
+  <a href="https://claysystems.de/"><img src="https://img.shields.io/badge/Clay_Systems-Founder_%26_CEO-1E4AA8?style=for-the-badge&logoColor=white" alt="Clay Systems" /></a>
   <a href="https://nassim.claysystems.de/"><img src="https://img.shields.io/badge/Portfolio-nassim.claysystems.de-1F3448?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/nam-mahmoudi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@nassimmahmoudi38"><img src="https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Erfurt,_Germany-2353C4?style=flat-square" alt="Erfurt, Germany" />
+  <img src="https://img.shields.io/badge/📍_Based_in_Germany-2353C4?style=flat-square" alt="Based in Germany" />
   <img src="https://img.shields.io/badge/Open_to-Projects_%26_Collaborations-2EA043?style=flat-square" alt="Open to projects and collaborations" />
 </p>
 
@@ -20,7 +20,7 @@
 
 I build software that takes real work off people's plates.
 
-I run **[ClaySystems](https://claysystems.de/)**, where I design and ship web applications and AI-powered automations for businesses that want things to simply work. Day to day I'm a **full-stack engineer** at heart: I enjoy crafting clean, intuitive interfaces in **React, Next.js and TypeScript**, and I care just as much about what happens behind them, with fast, reliable backends in **Node.js, Python and Java**.
+I run **[Clay Systems](https://claysystems.de/)**, where I design and ship web applications and AI-powered automations that help small and mid-sized businesses go digital. Day to day I'm a **full-stack engineer** at heart: I enjoy crafting clean, intuitive interfaces in **React, Next.js and TypeScript**, and I care just as much about what happens behind them, with fast, reliable backends in **Node.js, Python and Java**.
 
 Lately most of my curiosity goes into **AI agents and automated workflows**: connecting LLMs to real tools and data so they solve actual problems instead of just demoing well.
 
@@ -28,7 +28,7 @@ Lately most of my curiosity goes into **AI agents and automated workflows**: con
 
 ### ⚡ Right now
 
-- 🏢 **Building** ClaySystems as its CEO &amp; founder
+- 🏢 **Building** Clay Systems as its CEO &amp; founder
 - 🤖 **Shipping** automated AI workflows for **Lectful Corporation (USA)**
 - 🚗 **Developing** robust web applications such as **Adam Fahrschule**
 - 🌱 **Learning** advanced AI agent integrations (Haystack, MCP) and Next.js performance tuning
@@ -79,15 +79,6 @@ Lately most of my curiosity goes into **AI agents and automated workflows**: con
 
 ---
 
-### 📊 GitHub at a glance
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NassimMahmoudi&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NassimMahmoudi&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
----
-
-<p align="center">
-  <i>Have an idea worth building? Let's talk on <a href="https://linkedin.com/in/nam-mahmoudi/">LinkedIn</a> or through <a href="https://claysystems.de/">ClaySystems</a>.</i>
+  <i>Have an idea worth building? Let's talk on <a href="https://linkedin.com/in/nam-mahmoudi/">LinkedIn</a> or through <a href="https://claysystems.de/">Clay Systems</a>.</i>
 </p>
